@@ -1,7 +1,5 @@
 # IoT-Based-Waste-Bin-Monitoring-System-Use-ESP8266-KiwisIot
 Waste management is an important challenge in smart cities, public places, and residential areas. 
-# iot-based-waste-bin-monitoring-using-esp8266-and-kiwisiot
-
 **Description:** An IoT-based smart waste bin monitoring system using ESP8266 and an ultrasonic sensor to monitor garbage levels in real time through the KiwisIoT cloud dashboard.
 
 # IoT-Based Waste Bin Monitoring Using ESP8266 & KiwisIoT
